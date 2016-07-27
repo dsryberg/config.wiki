@@ -1,4 +1,4 @@
-[Main](wiki)
+[Main](Home)
 ---
 What!
 ***
