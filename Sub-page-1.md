@@ -1,4 +1,4 @@
-[GitHub](https://github.com/)
+[Main](../)
 ---
 What!
 ***
